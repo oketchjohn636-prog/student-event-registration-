@@ -2,7 +2,7 @@
 $host = "sql200.infinityfree.com";
 $dbname = "ifo_43720543_student";
 $username = "ifo_43720543";
-$password = "YOUR_INFINTYFREE_PASSWORD";
+$password = "John6011";
 
 if ($_SERVER["REQUEST_METHOD"] !== "POST") {
     exit("Invalid request.");
