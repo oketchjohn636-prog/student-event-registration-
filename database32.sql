@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS student_event_db;
+USE student_event_db;
+
+CREATE TABLE IF NOT EXISTS registrations (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    full_name VARCHAR(100) NOT NULL,
+    reg_no VARCHAR(50) NOT NULL,
+    email VARCHAR(120) NOT NULL,
+    phone VARCHAR(20) NOT NULL,
+    course VARCHAR(100) NOT NULL,
+    event_name VARCHAR(100) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
