@@ -1,8 +1,8 @@
 <?php
-$host = "localhost";
-$dbname = "student_event_db";
-$username = "root";
-$password = "";
+$host = "sql200.infinityfree.com";
+$dbname = "ifo_43720543_student";
+$username = "ifo_43720543";
+$password = "YOUR_INFINTYFREE_PASSWORD";
 
 if ($_SERVER["REQUEST_METHOD"] !== "POST") {
     exit("Invalid request.");
